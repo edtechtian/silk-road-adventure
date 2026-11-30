@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f1e7">
+  <meta name="description" content="An offline, illustrated Silk Road adventure for Grade 6. Explore, trade, learn Chinese, and discover the connections between cultures.">
+  <title>丝绸之路大冒险 · Silk Road Adventure</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%232a5447'/%3E%3Cpath d='m24 7 6 17-6 17-6-17Z' fill='%23ecd7a5'/%3E%3Cpath d='m7 24 17-6 17 6-17 6Z' fill='%23c08751'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to adventure</a>
+  <header id="header"></header>
+  <main id="main" tabindex="-1"><p class="loading">Unfolding your atlas…</p></main>
+  <footer class="footer"><span class="footer-brand">丝绸之路 <span>·</span> A world of connections</span><span>GRADE 6 · PYP INQUIRY ADVENTURE</span><span id="save-status" role="status">Saved on this device</span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-top"><h2 id="dialog-title"></h2><button class="icon-button" id="close-dialog" aria-label="Close panel">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="no-script">Enable JavaScript to start this offline adventure. No internet connection or account is needed.</p></noscript>
+</body>
+</html>
